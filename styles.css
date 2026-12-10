@@ -1,0 +1,37 @@
+.photo {
+    width: 150px
+}
+
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content:space-around;
+    width: 400px;
+    margin:auto;    
+    text-align: center;
+    color:#e5e5e5;
+    background: #14213d;
+    border-bottom: 10px solid #fca311
+}
+
+.border-blue {
+    border: 1px dashed blue;
+
+}
+
+.crete-round-regular {
+  font-family: "Crete Round", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.crete-round-regular-italic {
+  font-family: "Crete Round", serif;
+  font-weight: 400;
+  font-style: italic;
+}
